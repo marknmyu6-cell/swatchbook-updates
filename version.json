@@ -1,12 +1,9 @@
 {
-    "version":  "1.80.1",
+    "version":  "1.80.2",
     "notes":  [
-                  "Unsaved work kept after a crash: the \"Restore\" bar now shows in Canvas, Model, Pose and Slice (it was hidden behind them)",
-                  "Sending to a resin printer can no longer freeze when the printer doesn\u0027t answer as the connection closes",
-                  "Slice preview: a print too big to show says so, and to open it in Bambu Studio",
-                  "Pose: seated trousers no longer push through themselves between the legs"
+                  "Send to printer: Vibration calibration, next to Flow calibration"
               ],
-    "page":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/tag/v1.80.1",
-    "zip":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/download/v1.80.1/SwatchBook-1.80.1.zip",
-    "sha256":  "1ade9c7544ca585686632781fa8f23008cb5b229dcc2619be79af432f7a38504"
+    "page":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/tag/v1.80.2",
+    "zip":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/download/v1.80.2/SwatchBook-1.80.2.zip",
+    "sha256":  "81406f1e573858aa4aca8a13f534f36e3c8ffc53f007b89c6f9d46b0cf5a7f8d"
 }
