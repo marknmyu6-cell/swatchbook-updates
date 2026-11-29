@@ -1,11 +1,17 @@
 {
-    "version":  "1.80.4",
+    "version":  "1.81.0",
     "notes":  [
-                  "The \"Unsaved work was kept\" offer finds a spot clear of the buttons in every mode and window size (it covered toolbars in Canvas, Sculpt and Generate), and only shows in the mode it belongs to",
-                  "Model: the show/hide eyes in the Objects list are easier to click",
-                  "Pose: in a small window the motion player no longer covers the Physics button"
+                  "Taskbar pop-up: click SwatchBook in the tray for every printer at a glance (progress, time left, AMS colours, next in the queue) with Pause, Stop and Camera; the pin keeps it on top as a status board (also View \u003e Status board); Pause and Camera under the taskbar preview while printing",
+                  "Several printers at once: your other saved printers are watched too, and the queue can send each print to whichever printer can take it (right model, filaments loaded); their spools get dates and dry-it-first warnings too, and Camera in the pop-up opens that printer\u0027s own camera",
+                  "Send to phone: a QR code opens the printers page and the last sliced file on your phone (home network only, off until you turn it on)",
+                  "Spools: swatch cards (a sample tile per spool, sliced ready to print) and printable labels with a QR code",
+                  "Spools: opened and dried dates, and a \"dry it first\" warning before printing with a spool that has been open too long in damp air",
+                  "Spools: notes per brand and colour, \"buy again\", and how its prints went",
+                  "Print history: a photo (from the camera when the print ends, or your own), stars and a note on each print; opening or slicing the model again shows \"Last time\"",
+                  "Upkeep: nozzle wear, counted in grams per nozzle (abrasive filaments count more), with a Changed it button",
+                  "Projects: a notes box kept inside the project file"
               ],
-    "page":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/tag/v1.80.4",
-    "zip":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/download/v1.80.4/SwatchBook-1.80.4.zip",
-    "sha256":  "82c304b68cff1d5ff73f888e14ad51e3cb0766d8b6fdff8d2621a97837dcee18"
+    "page":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/tag/v1.81.0",
+    "zip":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/download/v1.81.0/SwatchBook-1.81.0.zip",
+    "sha256":  "9f4f40ebb2745074a90197cc6dedc164e77ea64c7429055fb67a8fc931235b9b"
 }
