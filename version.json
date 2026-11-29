@@ -1,9 +1,15 @@
 {
-    "version":  "1.80.2",
+    "version":  "1.80.3",
     "notes":  [
-                  "Send to printer: Vibration calibration, next to Flow calibration"
+                  "Print queue: a print that fails to send stays in the queue with the reason, and its timed start is switched off so it does not keep retrying",
+                  "Queue times: \"Tonight 10 pm\" picked after 10 pm means tomorrow night, instead of starting the print at once",
+                  "Spoolman: a spool deleted or archived there is said once and the slot unlinked, instead of an error after every print",
+                  "Printer: a printer still starting up is connected to once it is ready; Bambu accounts in China sign in; the same print is no longer listed twice in the history",
+                  "H2C and H2D: each external spool goes to its own nozzle (both went to the same one)",
+                  "Resin printers: a printer that is out of reach no longer leaves a stop waiting forever",
+                  "New project: picking a printer with a smaller plate moves models that now hang over its edge back on (Ctrl+Z puts them back); a model bigger than the plate says so, instead of \"press A\""
               ],
-    "page":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/tag/v1.80.2",
-    "zip":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/download/v1.80.2/SwatchBook-1.80.2.zip",
-    "sha256":  "81406f1e573858aa4aca8a13f534f36e3c8ffc53f007b89c6f9d46b0cf5a7f8d"
+    "page":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/tag/v1.80.3",
+    "zip":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/download/v1.80.3/SwatchBook-1.80.3.zip",
+    "sha256":  "bcd6312f680dbb6816cf99c3e9498ad56bb0d42dc420d09379edce77f8c8fdad"
 }
