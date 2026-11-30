@@ -1,16 +1,16 @@
 {
-    "version":  "1.82.0",
+    "version":  "1.83.0",
     "notes":  [
-                  "Kit parts: 34 ready-made parts in Model mode (Add \u003e Kit parts): panels, vents, bolts and rivets, pipes, gears and brackets, buttons and handles, each with its own settings",
-                  "Bolts and screws: an optional shank with a real printed thread (M3 to M10), and nuts with the matching thread",
-                  "Attachment points: mark spots on a part (Edit \u003e Add attachment point); moving it near another part\u0027s spot snaps them together, R turns it a quarter, Shift skips; they follow Edit mode changes, Mirror and Array copies",
-                  "Blend join: join the selected objects with a rounded, smooth-shaded seam where they meet; the rest stays exactly as it was",
-                  "Along a curve: draw a line in Model mode for a pipe or cable, or a row of copies that follows it; in Paint, place Workbench parts along a line on the model (drag its points to adjust)",
-                  "Workbench: search, folders, tags and sorting; a Kit tab with the ready-made parts for every mode (Use or drag); import a folder of models as parts",
-                  "Placing parts in Paint: a shorter bar, with the colour and size sliders under More",
-                  "Models with no colours (an OBJ without materials) come in grey, not black"
+                  "Canvas: Repeat along a strip (Edit menu): one motif repeated into a band, with a gap and every other one flipped",
+                  "Canvas: Wrap onto a shape (Edit menu): wrap a drawn band round a cylinder, cone, sphere or a ribbon you click, turn it to match your drawing, and keep it as a guide to trace or as line art: sleeves, cuffs, hems, belts",
+                  "Canvas: Pattern on cloth (Edit \u003e Draw helpers): plaid, stripes, florals or your own layer bend with a grid you drag into folds, with fold shading",
+                  "Canvas: 3D shapes: boxes, cylinders, spheres, cones and pyramids turned into place over your sketch, with hidden edges and form rings, as a guide to draw over",
+                  "Canvas: Ellipse guides and fisheye (4 and 5 point) perspective in Guides: strokes snap to rims, wheels and curved lines",
+                  "Canvas: Flat colours: every closed area filled in one go, small gaps closed, no halos under the lines",
+                  "Canvas: Light from line art: drag a sun for cel or soft shadow and highlight layers",
+                  "Canvas: Focus lines and speed lines, and Hair strands that follow curves you draw, gathering into locks"
               ],
-    "page":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/tag/v1.82.0",
-    "zip":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/download/v1.82.0/SwatchBook-1.82.0.zip",
-    "sha256":  "cfb521f5cc46c39072b86bd299d688448bb8259188745f159bd86abff88f2f84"
+    "page":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/tag/v1.83.0",
+    "zip":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/download/v1.83.0/SwatchBook-1.83.0.zip",
+    "sha256":  "74f68c8f8e0f7471237817661c3bf900154410c6a16ff89f501aaf2ffdb6b530"
 }
