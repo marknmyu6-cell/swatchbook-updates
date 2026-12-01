@@ -1,16 +1,16 @@
 {
-    "version":  "1.84.0",
+    "version":  "1.85.0",
     "notes":  [
-                  "Canvas: Line weight (Edit \u003e Draw helpers): thicker outer contours, ink filled into the corners where lines meet, and tapered line ends, on a new layer",
-                  "Canvas: Screentone: fill a selection, a clicked shape or a layer with manga dots, lines, fading dots or sand; neighbouring fills line up",
-                  "Canvas: Folds: pipe, zigzag, spiral and drape crease lines for cloth, shaped by dragging their handles",
-                  "Canvas: 3D shapes can cast a soft or hard ground shadow from a sun you drag, on its own layer",
-                  "Canvas: Text on a surface: wrap lettering or a logo round a cylinder, cone or sphere, or set it along a curve you click",
-                  "Canvas: Colour harmony: complementary, triad and more from one colour, plus warm light and cool shadow, added to your swatches in one click",
-                  "Fixed: a picture dragged in from a browser no longer fails to drop",
-                  "Posing: jackets no longer sink into the body after sitting, and shorts no longer fold through themselves when sitting"
+                  "Timelapse in Paint, Model and Pose: every change is recorded, then played back as you saw it or with a turning camera",
+                  "Timelapse videos your way (Canvas too): any length or full length, just the part you want, square, 9:16 or 16:9, frame rate, ending spin or hold",
+                  "Canvas: moving a layer snaps to the page and to other layers, with guide lines (hold Alt to move freely)",
+                  "Canvas: Trim to content, trimmed exports, and Export each layer (or each frame) as its own PNG",
+                  "Sliders: the mouse wheel nudges them (Shift for bigger steps); double-click puts one back to its default",
+                  "Messages: the bell keeps the last 50, with their buttons, for the ones that vanished too fast",
+                  "Reopen the last file you closed with Ctrl+Shift+T, or from File \u003e Recently closed",
+                  "While printing: sleep or turn off the PC when the print is done, after a 60 s countdown you can cancel"
               ],
-    "page":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/tag/v1.84.0",
-    "zip":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/download/v1.84.0/SwatchBook-1.84.0.zip",
-    "sha256":  "8ebc771cd5ab05a405ea27239377987f4e3e27541c905db30d5478ee0bc6ddc7"
+    "page":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/tag/v1.85.0",
+    "zip":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/download/v1.85.0/SwatchBook-1.85.0.zip",
+    "sha256":  "0f022dba61271fc130d5f3cce3a3152f468aeb05f72694792d427e5f45e8abd4"
 }
