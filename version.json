@@ -1,16 +1,16 @@
 {
-    "version":  "1.83.0",
+    "version":  "1.84.0",
     "notes":  [
-                  "Canvas: Repeat along a strip (Edit menu): one motif repeated into a band, with a gap and every other one flipped",
-                  "Canvas: Wrap onto a shape (Edit menu): wrap a drawn band round a cylinder, cone, sphere or a ribbon you click, turn it to match your drawing, and keep it as a guide to trace or as line art: sleeves, cuffs, hems, belts",
-                  "Canvas: Pattern on cloth (Edit \u003e Draw helpers): plaid, stripes, florals or your own layer bend with a grid you drag into folds, with fold shading",
-                  "Canvas: 3D shapes: boxes, cylinders, spheres, cones and pyramids turned into place over your sketch, with hidden edges and form rings, as a guide to draw over",
-                  "Canvas: Ellipse guides and fisheye (4 and 5 point) perspective in Guides: strokes snap to rims, wheels and curved lines",
-                  "Canvas: Flat colours: every closed area filled in one go, small gaps closed, no halos under the lines",
-                  "Canvas: Light from line art: drag a sun for cel or soft shadow and highlight layers",
-                  "Canvas: Focus lines and speed lines, and Hair strands that follow curves you draw, gathering into locks"
+                  "Canvas: Line weight (Edit \u003e Draw helpers): thicker outer contours, ink filled into the corners where lines meet, and tapered line ends, on a new layer",
+                  "Canvas: Screentone: fill a selection, a clicked shape or a layer with manga dots, lines, fading dots or sand; neighbouring fills line up",
+                  "Canvas: Folds: pipe, zigzag, spiral and drape crease lines for cloth, shaped by dragging their handles",
+                  "Canvas: 3D shapes can cast a soft or hard ground shadow from a sun you drag, on its own layer",
+                  "Canvas: Text on a surface: wrap lettering or a logo round a cylinder, cone or sphere, or set it along a curve you click",
+                  "Canvas: Colour harmony: complementary, triad and more from one colour, plus warm light and cool shadow, added to your swatches in one click",
+                  "Fixed: a picture dragged in from a browser no longer fails to drop",
+                  "Posing: jackets no longer sink into the body after sitting, and shorts no longer fold through themselves when sitting"
               ],
-    "page":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/tag/v1.83.0",
-    "zip":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/download/v1.83.0/SwatchBook-1.83.0.zip",
-    "sha256":  "74f68c8f8e0f7471237817661c3bf900154410c6a16ff89f501aaf2ffdb6b530"
+    "page":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/tag/v1.84.0",
+    "zip":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/download/v1.84.0/SwatchBook-1.84.0.zip",
+    "sha256":  "8ebc771cd5ab05a405ea27239377987f4e3e27541c905db30d5478ee0bc6ddc7"
 }
