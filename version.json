@@ -1,16 +1,15 @@
 {
-    "version":  "1.85.0",
+    "version":  "1.86.0",
     "notes":  [
-                  "Timelapse in Paint, Model and Pose: every change is recorded, then played back as you saw it or with a turning camera",
-                  "Timelapse videos your way (Canvas too): any length or full length, just the part you want, square, 9:16 or 16:9, frame rate, ending spin or hold",
-                  "Canvas: moving a layer snaps to the page and to other layers, with guide lines (hold Alt to move freely)",
-                  "Canvas: Trim to content, trimmed exports, and Export each layer (or each frame) as its own PNG",
-                  "Sliders: the mouse wheel nudges them (Shift for bigger steps); double-click puts one back to its default",
-                  "Messages: the bell keeps the last 50, with their buttons, for the ones that vanished too fast",
-                  "Reopen the last file you closed with Ctrl+Shift+T, or from File \u003e Recently closed",
-                  "While printing: sleep or turn off the PC when the print is done, after a 60 s countdown you can cancel"
+                  "Garment templates in Pose: tee, tank, shirt, jacket, hoodie, dress, skirts, shorts, jeans, trousers, joggers, each sewn from its own pattern to her measurements",
+                  "Garment details: pressed pleats, stitched pockets, a hood, cuffs, a zip or buttons you can see, darts, sleeve and hem length; ready outfits in layers, and your own saved",
+                  "Change a pattern in plain words (\"shorter sleeves, add a hood\"), no AI needed",
+                  "Prints on each pattern piece: a different print on the sleeves, the pockets or the back",
+                  "Clothes on the move: walk, turn, sit and wave with the cloth following, and save it as a video",
+                  "Rigged garment export (GLB/OBJ): skin weights, mesh density down to quads, thickness, baked texture size; paint the weights yourself",
+                  "Sewn clothes sit closer and smoother: seams no longer curl or float off the body"
               ],
-    "page":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/tag/v1.85.0",
-    "zip":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/download/v1.85.0/SwatchBook-1.85.0.zip",
-    "sha256":  "0f022dba61271fc130d5f3cce3a3152f468aeb05f72694792d427e5f45e8abd4"
+    "page":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/tag/v1.86.0",
+    "zip":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/download/v1.86.0/SwatchBook-1.86.0.zip",
+    "sha256":  "a32d6786902370785caa62f280adb96ef6835625b14049a2fdfc552589aa2351"
 }
