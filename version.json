@@ -1,12 +1,20 @@
 {
-    "version":  "1.86.1",
+    "version":  "1.87.0",
     "notes":  [
-                  "Sleeves are cut as set-in sleeves: no more crumpled armholes, and nothing pokes into her at the armpits when her arms are down",
-                  "A hood lies down her back instead of standing up behind her head",
-                  "Pleated skirts with 16 or more pleats stay up",
-                  "Two videos of the same move come out the same"
+                  "Anime figures in Pose: Figure \u003e Anime gives a clean anime body and head (smooth, with shallow eye dips), posed with every pose you already have",
+                  "Draw on the figure: ink laid on the skin stays on it when you turn the head, change the pose or play a move; keep a face to put on another figure",
+                  "Heads from VRoid: load a .vrm and the figure\u0027s own head takes its shape, as plain grey with a smooth neck",
+                  "Face styles for the realistic figure: Plain, Handsome / Pretty and Anime",
+                  "A live 3D layer in Canvas: a posed figure, a scene, a hand or shapes inside your drawing, still turnable, with flat + ink and tone looks",
+                  "Line layers in Canvas: lines you can pick, move, reshape, thicken or cut after drawing, crisp at any zoom; hold at the end of a stroke to snap it to a shape",
+                  "Comic pages: panel layouts and cuts, speech balloons with vertical text, several pages with numbers, print PDF with bleed and Webtoon export",
+                  "Animation extras: light table, camera moves, sound in the video, layer comps and recorded actions",
+                  "Drawing helpers: fill that reads the line art layer, colorize from dabs, line art from a picture, pen speed, puppet warp",
+                  "Bambu sign-in on Bambu\u0027s own page, now that their website turns the old sign-in away",
+                  "Install Blender falls back to the Microsoft Store copy, then the download page, when Blender\u0027s site blocks the download",
+                  "Tours and lessons bring a slid-away panel out to show what they point at"
               ],
-    "page":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/tag/v1.86.1",
-    "zip":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/download/v1.86.1/SwatchBook-1.86.1.zip",
-    "sha256":  "eaf77abc6883c70dc5e6cde0f6e5445d9adff6f1f76fd17f81c3722e81821917"
+    "page":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/tag/v1.87.0",
+    "zip":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/download/v1.87.0/SwatchBook-1.87.0.zip",
+    "sha256":  "313ebafa355bff6fecddcd8bc8b186efb1239786df26ed437c80eb5e4039c413"
 }
