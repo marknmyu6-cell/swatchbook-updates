@@ -1,12 +1,15 @@
 {
-    "version":  "1.87.1",
+    "version":  "1.87.2",
     "notes":  [
-                  "The Project button is now Home: it takes you back to the start screen",
-                  "The top bar comes back whenever the mouse reaches the top of the window, even in a quick move or with a screen above, like the Windows taskbar",
-                  "The view cube in Paint stays below the tool bar instead of sitting on it",
-                  "Connecting a printer over LAN says up front that LAN Only Mode takes it off Bambu\u0027s cloud, so the Bambu Handy app can\u0027t see it until you switch it off"
+                  "Arrange picks your model by itself when it\u0027s the only one, so moving, turning and sizing work straight away",
+                  "With nothing picked, the bottom line says to click a model",
+                  "Plainer descriptions on the mode buttons, and a clearer note when a model is several loose pieces",
+                  "Painting supports green now switches supports to Where I paint, so the print gets exactly those (before, Off ignored the paint and Automatic added its own)",
+                  "Slice is now Ctrl+R, as in Bambu Studio and Orca",
+                  "Sending a print stays in SwatchBook: Preview \u0026 send goes straight to the printer in Developer Mode, or through Bambu Connect where you press Print",
+                  "If Bambu\u0027s slicer stalls (sitting idle for a minute without writing anything), SwatchBook starts it again by itself"
               ],
-    "page":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/tag/v1.87.1",
-    "zip":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/download/v1.87.1/SwatchBook-1.87.1.zip",
-    "sha256":  "edfbf55fcadcab5033419fa714fb53822c7fafc39c2cce6b4e2480d75f41c7f1"
+    "page":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/tag/v1.87.2",
+    "zip":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/download/v1.87.2/SwatchBook-1.87.2.zip",
+    "sha256":  "d5f482b0a8395f07e570c46567e215ff1589e2c9530092692f3e752739e7ca78"
 }
