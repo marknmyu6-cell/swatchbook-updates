@@ -1,20 +1,12 @@
 {
-    "version":  "1.87.0",
+    "version":  "1.87.1",
     "notes":  [
-                  "Anime figures in Pose: Figure \u003e Anime gives a clean anime body and head (smooth, with shallow eye dips), posed with every pose you already have",
-                  "Draw on the figure: ink laid on the skin stays on it when you turn the head, change the pose or play a move; keep a face to put on another figure",
-                  "Heads from VRoid: load a .vrm and the figure\u0027s own head takes its shape, as plain grey with a smooth neck",
-                  "Face styles for the realistic figure: Plain, Handsome / Pretty and Anime",
-                  "A live 3D layer in Canvas: a posed figure, a scene, a hand or shapes inside your drawing, still turnable, with flat + ink and tone looks",
-                  "Line layers in Canvas: lines you can pick, move, reshape, thicken or cut after drawing, crisp at any zoom; hold at the end of a stroke to snap it to a shape",
-                  "Comic pages: panel layouts and cuts, speech balloons with vertical text, several pages with numbers, print PDF with bleed and Webtoon export",
-                  "Animation extras: light table, camera moves, sound in the video, layer comps and recorded actions",
-                  "Drawing helpers: fill that reads the line art layer, colorize from dabs, line art from a picture, pen speed, puppet warp",
-                  "Bambu sign-in on Bambu\u0027s own page, now that their website turns the old sign-in away",
-                  "Install Blender falls back to the Microsoft Store copy, then the download page, when Blender\u0027s site blocks the download",
-                  "Tours and lessons bring a slid-away panel out to show what they point at"
+                  "The Project button is now Home: it takes you back to the start screen",
+                  "The top bar comes back whenever the mouse reaches the top of the window, even in a quick move or with a screen above, like the Windows taskbar",
+                  "The view cube in Paint stays below the tool bar instead of sitting on it",
+                  "Connecting a printer over LAN says up front that LAN Only Mode takes it off Bambu\u0027s cloud, so the Bambu Handy app can\u0027t see it until you switch it off"
               ],
-    "page":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/tag/v1.87.0",
-    "zip":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/download/v1.87.0/SwatchBook-1.87.0.zip",
-    "sha256":  "313ebafa355bff6fecddcd8bc8b186efb1239786df26ed437c80eb5e4039c413"
+    "page":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/tag/v1.87.1",
+    "zip":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/download/v1.87.1/SwatchBook-1.87.1.zip",
+    "sha256":  "edfbf55fcadcab5033419fa714fb53822c7fafc39c2cce6b4e2480d75f41c7f1"
 }
