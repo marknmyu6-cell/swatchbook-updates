@@ -1,15 +1,12 @@
 {
-    "version":  "1.86.0",
+    "version":  "1.86.1",
     "notes":  [
-                  "Garment templates in Pose: tee, tank, shirt, jacket, hoodie, dress, skirts, shorts, jeans, trousers, joggers, each sewn from its own pattern to her measurements",
-                  "Garment details: pressed pleats, stitched pockets, a hood, cuffs, a zip or buttons you can see, darts, sleeve and hem length; ready outfits in layers, and your own saved",
-                  "Change a pattern in plain words (\"shorter sleeves, add a hood\"), no AI needed",
-                  "Prints on each pattern piece: a different print on the sleeves, the pockets or the back",
-                  "Clothes on the move: walk, turn, sit and wave with the cloth following, and save it as a video",
-                  "Rigged garment export (GLB/OBJ): skin weights, mesh density down to quads, thickness, baked texture size; paint the weights yourself",
-                  "Sewn clothes sit closer and smoother: seams no longer curl or float off the body"
+                  "Sleeves are cut as set-in sleeves: no more crumpled armholes, and nothing pokes into her at the armpits when her arms are down",
+                  "A hood lies down her back instead of standing up behind her head",
+                  "Pleated skirts with 16 or more pleats stay up",
+                  "Two videos of the same move come out the same"
               ],
-    "page":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/tag/v1.86.0",
-    "zip":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/download/v1.86.0/SwatchBook-1.86.0.zip",
-    "sha256":  "a32d6786902370785caa62f280adb96ef6835625b14049a2fdfc552589aa2351"
+    "page":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/tag/v1.86.1",
+    "zip":  "https://github.com/marknmyu6-cell/swatchbook-updates/releases/download/v1.86.1/SwatchBook-1.86.1.zip",
+    "sha256":  "eaf77abc6883c70dc5e6cde0f6e5445d9adff6f1f76fd17f81c3722e81821917"
 }
